@@ -1,4 +1,4 @@
-from atv1.banco import Banco
+from atv1_classe.banco import Banco
 
 class Agencia(Banco):
     def __init__(self,nome,endereco,numero):
